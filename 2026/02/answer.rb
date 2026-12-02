@@ -14,21 +14,27 @@ module Day02
     INPUT.first.chomp.chars.each do |char|
       start_index = WAY_POINTS.index(start)
       dest_index = WAY_POINTS.index(char)
-      distance += dest_index > start_index ? dest_index - start_index : (dest_index - start_index) + 6
-      # puts({
-      #        'start' => start,
-      #        'dest' => char,
-      #        'start_index' => start_index,
-      #        'dest_index' => dest_index,
-      #        'distance' => distance
-      #      })
+      new_distance = dest_index - start_index
+      distance += dest_index > start_index ? new_distance : new_distance + 6
       start = char
     end
     distance
   end
 
+  VALUE_WAY_POINTS = %w[r v b g y o].freeze
   def self.part2
-    INPUT.sum do |row|
+    distance = 0
+    start = 'r'
+    sorted = INPUT.first.chomp.chars.sort_by { |char| VALUE_WAY_POINTS.index(char) }
+
+    sorted.each do |char|
+      start_index = WAY_POINTS.index(start)
+      dest_index = WAY_POINTS.index(char)
+      new_distance = dest_index - start_index
+      distance += dest_index > start_index ? new_distance : new_distance + 6
+      start = char
     end
+
+    distance
   end
 end

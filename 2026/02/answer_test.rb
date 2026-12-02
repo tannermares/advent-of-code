@@ -12,7 +12,6 @@ class TestDay02 < Test::Unit::TestCase
   end
 
   def test_part2
-    omit
-    Day02::SAMPLE ? assert_equal(nil, Day02.part2) : assert_equal(nil, Day02.part2)
+    Day02::SAMPLE ? assert_equal(32, Day02.part2) : assert_equal(6007, Day02.part2)
   end
 end
