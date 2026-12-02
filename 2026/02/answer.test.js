@@ -6,18 +6,10 @@ const { part1, part2, SAMPLE } = require('./answer.js')
 
 describe('day02', () => {
   test('part1', (t) => {
-    t.skip()
-    return
-    SAMPLE
-      ? assert.strictEqual(part1(), null)
-      : assert.strictEqual(part1(), null)
+    SAMPLE ? assert.strictEqual(part1(), 16) : assert.strictEqual(part1(), 3625)
   })
 
   test('part2', (t) => {
-    t.skip()
-    return
-    SAMPLE
-      ? assert.strictEqual(part2(), null)
-      : assert.strictEqual(part2(), null)
+    SAMPLE ? assert.strictEqual(part2(), 32) : assert.strictEqual(part2(), 6007)
   })
 })

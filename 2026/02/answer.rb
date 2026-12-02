@@ -7,7 +7,8 @@ module Day02
   INPUT_PATH = File.join(File.dirname(__FILE__), SAMPLE ? 'sample.txt' : 'input.txt').freeze
   INPUT = File.readlines(INPUT_PATH)
   WAY_POINTS = %w[r o y g b v].freeze
-  # o, b, b, v, b
+  VALUE_WAY_POINTS = %w[r v b g y o].freeze
+
   def self.part1
     distance = 0
     start = 'r'
@@ -21,7 +22,6 @@ module Day02
     distance
   end
 
-  VALUE_WAY_POINTS = %w[r v b g y o].freeze
   def self.part2
     distance = 0
     start = 'r'
