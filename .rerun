@@ -1,0 +1,2 @@
+-b
+--pattern '**/*.{rb,js,txt}'
