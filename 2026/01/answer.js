@@ -9,11 +9,33 @@ const input = fs
   .split('\n')
 
 function part1() {
-  return input.map((row) => {}).reduce((acc, n) => (acc += n))
+  const map = {}
+
+  input.forEach((row) => {
+    const id = parseInt(row.trim(), 10)
+    map[id] = map[id] ? map[id] + 1 : 1
+  })
+
+  return Object.entries(map)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 3)
+    .map(([k, _]) => k)
+    .reduce((acc, n) => acc * n)
 }
 
 function part2() {
-  return input.map((row) => {}).reduce((acc, n) => (acc += n))
+  const map = {}
+
+  input.forEach((row) => {
+    const id = parseInt(row.trim(), 10)
+    map[id] = map[id] ? map[id] + 1 : 1
+  })
+
+  return Object.entries(map)
+    .sort((a, b) => a[1] - b[1])
+    .slice(0, 3)
+    .map(([k, _]) => k)
+    .reduce((acc, n) => acc * n)
 }
 
 module.exports = { part1, part2, SAMPLE }
