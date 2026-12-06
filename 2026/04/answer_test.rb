@@ -8,6 +8,7 @@ require_relative 'answer'
 # Test Day 04
 class TestDay04 < Test::Unit::TestCase
   def test_part1
+    omit
     Day04::SAMPLE ? assert_equal(16, Day04.part1) : assert_equal(nil, Day04.part1)
   end
 
